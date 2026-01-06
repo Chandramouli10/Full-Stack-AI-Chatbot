@@ -1,0 +1,36 @@
+.chat-container {
+  width: 400px;
+  margin: 40px auto;
+  border: 1px solid #ccc;
+  padding: 15px;
+  border-radius: 8px;
+  font-family: Arial, sans-serif;
+}
+
+.messages {
+  height: 300px;
+  overflow-y: auto;
+  margin-bottom: 10px;
+}
+
+.message {
+  margin-bottom: 6px;
+}
+
+.typing {
+  font-style: italic;
+  color: gray;
+}
+
+.input-box {
+  display: flex;
+}
+
+input {
+  flex: 1;
+  padding: 6px;
+}
+
+button {
+  margin-left: 5px;
+}
